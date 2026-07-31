@@ -35,4 +35,4 @@ void loop() {
       Serial.println(">> Emergency Reset Completed. All operations disabled safely.");
     }
   }
-}
+} 
